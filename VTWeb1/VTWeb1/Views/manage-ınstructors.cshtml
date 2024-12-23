@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eğitmen Yönetimi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .table-container {
+      max-width: 800px;
+      margin: 20px auto;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+    table th {
+      background-color: #ff0000;
+    }
+    .add-teacher-form {
+      margin-top: 20px;
+      text-align: center;
+    }
+    .add-teacher-form input {
+      margin: 5px;
+      padding: 10px;
+      width: 200px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    .add-teacher-form button {
+      padding: 10px 20px;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Eğitmen Yönetimi</h1>
+  </div>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Eğitmen ID</th>
+          <th>Ad Soyad</th>
+          <th>Görevi</th>
+          <th>Bölüm</th>
+          <th>İşlem</th>
+        </tr>
+      </thead>
+      <tbody id="teacher-list">
+        <!-- Dinamik olarak buraya eğitmenler eklenecek -->
+      </tbody>
+    </table>
+    <div class="add-teacher-form">
+      <h3>Yeni Eğitmen Ekle</h3>
+      <input type="text" placeholder="Ad Soyad" id="teacher-name">
+      <input type="text" placeholder="Görev" id="teacher-role">
+      <input type="text" placeholder="Bölüm" id="teacher-department">
+      <input type="email" placeholder="E-Posta" id="teacher-email">
+      <button onclick="addTeacher()">Ekle</button>
+    </div>
+  </div>
+  <script>
+    const teacherList = document.getElementById("teacher-list");
+
+    // Örnek eğitmen verileri
+    const teachers = [
+      { id: "T001", name: "Ayşe Kılıç", role: "Eğitmen", department: "Bilgisayar Mühendisliği" },
+      { id: "T002", name: "Ahmet Yılmaz", role: "Eğitmen", department: "Yazılım Mühendisliği" },
+    ];
+
+    // Tabloyu doldurmak
+    function renderTeachers() {
+      teacherList.innerHTML = "";
+      teachers.forEach(teacher => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>${teacher.id}</td>
+          <td>${teacher.name}</td>
+          <td>${teacher.role}</td>
+          <td>${teacher.department}</td>
+          <td><button onclick="deleteTeacher('${teacher.id}')">Sil</button></td>
+        `;
+        teacherList.appendChild(row);
+      });
+    }
+
+    function deleteTeacher(id) {
+      const index = teachers.findIndex(teacher => teacher.id === id);
+      if (index > -1) {
+        teachers.splice(index, 1);
+        renderTeachers();
+      }
+    }
+
+    function addTeacher() {
+      const name = document.getElementById("teacher-name").value;
+      const role = document.getElementById("teacher-role").value;
+      const department = document.getElementById("teacher-department").value;
+      const email = document.getElementById("teacher-email").value;
+
+      if (name && role && department && email) {
+        teachers.push({ id: T00${teachers.length + 1}, name, role, department });
+        renderTeachers();
+        alert("Eğitmen başarıyla eklendi!");
+      } else {
+        alert("Lütfen tüm alanları doldurun.");
+      }
+    }
+
+    renderTeachers();
+  </script>
+</body>
+</html>

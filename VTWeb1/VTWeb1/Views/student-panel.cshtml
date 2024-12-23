@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Öğrenci Paneli</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .menu {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    .menu button {
+      margin: 0 10px;
+      padding: 10px 20px;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .student-info {
+      text-align: center;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Öğrenci Paneli</h1>
+  </div>
+  <div class="student-info">
+    <h3>Öğrenci Bilgileri</h3>
+    <p><strong>Ad Soyad:</strong> Ali Yılmaz</p>
+    <p><strong>Student ID:</strong> 12345</p>
+  </div>
+  <div class="menu">
+    <button onclick="window.location.href='course-selection.html'">Ders Seçimi</button>
+    <button onclick="window.location.href='my-courses.html'">Derslerim</button>
+    <button onclick="window.location.href='index.html'">Çikis Yap</button>
+
+  </div>
+  <script>
+    function navigate(url) {
+      window.location.href = url;
+    }
+  </script>
+</body>
+</html>

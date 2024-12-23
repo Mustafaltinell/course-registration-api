@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Öğrenci Yönetimi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .table-container {
+      max-width: 800px;
+      margin: 20px auto;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+    table th {
+      background-color: #ff0000;
+    }
+    .add-student-form {
+      margin-top: 20px;
+      text-align: center;
+    }
+    .add-student-form input {
+      margin: 5px;
+      padding: 10px;
+      width: 200px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    .add-student-form button {
+      padding: 10px 20px;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Öğrenci Yönetimi</h1>
+  </div>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Öğrenci ID</th>
+          <th>Ad Soyad</th>
+          <th>E-Posta</th>
+          <th>İşlem</th>
+        </tr>
+      </thead>
+      <tbody id="student-list">
+        <!-- Dinamik olarak buraya öğrenciler eklenecek -->
+      </tbody>
+    </table>
+    <div class="add-student-form">
+      <h3>Yeni Öğrenci Ekle</h3>
+      <input type="text" placeholder="Ad Soyad" id="student-name">
+      <input type="email" placeholder="E-Posta" id="student-email">
+      <input type="text" placeholder="Danışman ID" id="advisor-id">
+      <button onclick="addStudent()">Ekle</button>
+    </div>
+  </div>
+  <script>
+    const studentList = document.getElementById("student-list");
+
+    // Örnek öğrenci verileri
+    const students = [
+      { id: "S001", name: "Mehmet Demir", email: "mehmet@example.com", advisorId: "T001" },
+      { id: "S002", name: "Ayşe Yıldız", email: "ayse@example.com", advisorId: "T002" },
+    ];
+
+    // Tabloyu doldurmak
+    function renderStudents() {
+      studentList.innerHTML = "";
+      students.forEach(student => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>${student.id}</td>
+          <td>${student.name}</td>
+          <td>${student.email}</td>
+          <td><button onclick="deleteStudent('${student.id}')">Sil</button></td>
+        `;
+        studentList.appendChild(row);
+      });
+    }
+
+    function deleteStudent(id) {
+      const index = students.findIndex(student => student.id === id);
+      if (index > -1) {
+        students.splice(index, 1);
+        renderStudents();
+      }
+    }
+
+    function addStudent() {
+      const name = document.getElementById("student-name").value;
+      const email = document.getElementById("student-email").value;
+      const advisorId = document.getElementById("advisor-id").value;
+
+      if (name && email && advisorId) {
+        students.push({ id: S00${students.length + 1}, name, email, advisorId });
+        renderStudents();
+        alert("Öğrenci başarıyla eklendi!");
+      } else {
+        alert("Lütfen tüm alanları doldurun.");
+      }
+    }
+
+    renderStudents();
+  </script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="styles.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yetkili Paneli</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #ff0000;
+    }
+    .menu {
+      display: flex;
+      justify-content: center;
+      margin: 20px 0;
+    }
+    .menu button {
+      margin: 0 10px;
+      padding: 10px 20px;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .advisor-info {
+      text-align: center;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Yetkili Paneli</h1>
+  </div>
+  <div class="advisor-info">
+    <h3>Eğitmen Bilgileri</h3>
+    <p><strong>Ad Soyad:</strong> Ayşe Kılıç</p>
+    <p><strong>Görev:</strong> Yazılım Eğitmeni</p>
+    <p><strong>Bölüm:</strong> Bilgisayar Mühendisliği</p>
+  </div>
+  <div class="menu">
+    <button onclick="window.location.href='manage-instructors.html'">Eğitmen Yönetimi</button>
+    <button onclick="window.location.href='manage-students.html'">Öğrenci Yönetimi</button>
+    <button onclick="window.location.href='all-users.html'">Tüm Kullanıcılar</button>
+    <button onclick="window.location.href='all-courses.html'">Tüm Dersler</button>
+    <button onclick="window.location.href='course-management.html'">Ders Yönetimi</button>
+    <button onclick="window.location.href='course-approval.html'">Ders Onaylama</button>
+    <button onclick="window.location.href='index.html'">Çıkış Yap</button>
+  </div>
+  <script>
+    function navigate(url) {
+      window.location.href = url;
+    }
+  </script>
+</body>
+</html>

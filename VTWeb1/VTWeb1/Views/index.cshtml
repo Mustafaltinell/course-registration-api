@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+    <link rel="stylesheet" href="styles.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Giriş Yap</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 50px;
+    }
+    .container {
+      max-width: 400px;
+      margin: auto;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+    .role-selector img {
+      width: 80px;
+      height: 80px;
+      margin: 10px;
+      cursor: pointer;
+      border-radius: 50%;
+    }
+    .role-selector img.selected {
+      border: 3px solid #007bff;
+    }
+    .form-control {
+      margin-bottom: 15px;
+    }
+    .form-control input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>Giriş Yap</h2>
+    <div class="role-selector">
+      <img id="advisor" src="https://w7.pngwing.com/pngs/469/438/png-transparent-man-teacher-light-skin-tone-emoji-icon-thumbnail.png" alt="Eğitmen" title="Eğitmen">
+      <img id="student" src="https://egitimgrafik.com/wp-content/uploads/2020/01/odevyapancocuk-1024x1024.png" alt="Öğrenci" title="Öğrenci">
+    </div>
+    <form id="login-form">
+      <div class="form-control">
+        <input type="text" id="username" placeholder="Kullanıcı Adı" required>
+      </div>
+      <div class="form-control">
+        <input type="password" id="password" placeholder="Şifre" required>
+      </div>
+      <button type="submit">Giriş Yap</button>
+    </form>
+  </div>
+  <script>
+
+
+  function login() {
+    const userType = document.querySelector('input[name="user-type"]:checked').value;
+
+    if (userType === "student") {
+      window.location.href = "student-panel.html";
+    } else if (userType === "advisor") {
+      window.location.href = "admin-panel.html";
+    }
+  }
+    let selectedRole = null;
+
+    document.querySelectorAll('.role-selector img').forEach(img => {
+      img.addEventListener('click', function () {
+        document.querySelectorAll('.role-selector img').forEach(i => i.classList.remove('selected'));
+        this.classList.add('selected');
+        selectedRole = this.id;
+      });
+    });
+
+    document.getElementById('login-form').addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (!selectedRole) {
+        alert("Lütfen bir rol seçin: Öğrenci veya Eğitmen.");
+        return;
+      }
+      if (selectedRole === 'student') {
+        window.location.href = 'student_panel.html';
+      } else {
+        window.location.href = 'advisor_panel.html';
+      }
+    });
+  </script>
+</body>
+</html>

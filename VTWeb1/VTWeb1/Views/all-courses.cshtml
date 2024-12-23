@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tüm Dersler</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .table-container {
+      max-width: 1000px;
+      margin: 20px auto;
+      border: 1px solid #ff0000;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table th, table td {
+      border: 1px solid #000000;
+      padding: 10px;
+      text-align: center;
+    }
+    table th {
+      background-color: #ff0000;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Tüm Dersler</h1>
+  </div>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Ders Kodu</th>
+          <th>Ders Adı</th>
+          <th>Ders Kredisi</th>
+          <th>Öğretim Görevlisi</th>
+          <th>Zorunlu mu?</th>
+        </tr>
+      </thead>
+      <tbody id="course-list">
+        <!-- Dinamik olarak dersler buraya eklenecek -->
+      </tbody>
+    </table>
+  </div>
+  <script>
+    // Örnek ders verileri
+    const courses = [
+      { code: "CS101", name: "Bilgisayar Programlama", credit: 4, instructor: "Dr. Ayşe Yılmaz", mandatory: "Evet" },
+      { code: "CS102", name: "Veritabanı Sistemleri", credit: 3, instructor: "Dr. Mehmet Demir", mandatory: "Hayır" },
+      { code: "CS103", name: "Ağ Sistemleri", credit: 3, instructor: "Dr. Emre Kaya", mandatory: "Evet" },
+    ];
+
+    // Dersleri listelemek
+    const courseList = document.getElementById("course-list");
+    courses.forEach(course => {
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td>${course.code}</td>
+        <td>${course.name}</td>
+        <td>${course.credit}</td>
+        <td>${course.instructor}</td>
+        <td>${course.mandatory}</td>
+      `;
+      courseList.appendChild(row);
+    });
+  </script>
+</body>
+</html>

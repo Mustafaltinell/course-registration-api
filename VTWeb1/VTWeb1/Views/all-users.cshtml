@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+ 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tüm Kullanıcılar</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .table-container {
+      max-width: 1000px;
+      margin: 20px auto;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+    table th {
+      background-color: #ff0000;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Tüm Kullanıcılar</h1>
+  </div>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Kullanıcı Adı</th>
+          <th>E-Posta</th>
+          <th>Şifre</th>
+          <th>Rol</th>
+          <th>ID</th>
+        </tr>
+      </thead>
+      <tbody id="user-list">
+        <!-- Dinamik olarak buraya kullanıcılar eklenecek -->
+      </tbody>
+    </table>
+  </div>
+  <script>
+    // Örnek kullanıcı verileri
+    const users = [
+      { id: "U001", username: "mehmetd", email: "mehmet@example.com", password: "12345", role: "Öğrenci" },
+      { id: "U002", username: "aysey", email: "ayse@example.com", password: "54321", role: "Eğitmen" },
+    ];
+
+    // Kullanıcıları listelemek
+    const userList = document.getElementById("user-list");
+    users.forEach(user => {
+      const row = document.createElement("tr");
+      row.innerHTML = `
+        <td>${user.username}</td>
+        <td>${user.email}</td>
+        <td>${user.password}</td>
+        <td>${user.role}</td>
+        <td>${user.id}</td>
+      `;
+      userList.appendChild(row);
+    });
+  </script>
+</body>
+</html>

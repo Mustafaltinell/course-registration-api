@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ders Onaylama</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .table-container {
+      max-width: 800px;
+      margin: 20px auto;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+    table th {
+      background-color: #ff0000;
+    }
+    .no-selection {
+      text-align: center;
+      margin-top: 20px;
+      font-size: 18px;
+      color: #777;
+    }
+    button {
+      padding: 8px 15px;
+      background-color: #28a745;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #218838;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Ders Onaylama</h1>
+  </div>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Seçim ID</th>
+          <th>Öğrenci ID</th>
+          <th>Ders Adı</th>
+          <th>İşlem</th>
+        </tr>
+      </thead>
+      <tbody id="approval-list">
+        <!-- Dinamik olarak ders seçimleri buraya eklenecek -->
+      </tbody>
+    </table>
+    <div id="no-selection" class="no-selection" style="display: none;">
+      Hiç ders seçimi yapılmamış.
+    </div>
+  </div>
+  <script>
+    // Örnek ders seçimleri
+    let selections = [
+      { id: 1, studentId: "20220101", courseName: "Bilgisayar Programlama" },
+      { id: 2, studentId: "20220102", courseName: "Veritabanı Sistemleri" },
+    ];
+
+    const approvalList = document.getElementById("approval-list");
+    const noSelectionMessage = document.getElementById("no-selection");
+
+    // Ders seçimlerini tabloya ekleme
+    function renderSelections() {
+      approvalList.innerHTML = "";
+      if (selections.length === 0) {
+        noSelectionMessage.style.display = "block";
+      } else {
+        noSelectionMessage.style.display = "none";
+        selections.forEach(selection => {
+          const row = document.createElement("tr");
+          row.innerHTML = `
+            <td>${selection.id}</td>
+            <td>${selection.studentId}</td>
+            <td>${selection.courseName}</td>
+            <td><button onclick="approveSelection(${selection.id})">Onayla</button></td>
+          `;
+          approvalList.appendChild(row);
+        });
+      }
+    }
+
+    // Seçimi onayla
+    function approveSelection(id) {
+      selections = selections.filter(selection => selection.id !== id);
+      alert("Ders seçimi onaylandı!");
+      renderSelections();
+    }
+
+    renderSelections();
+  </script>
+</body>
+</html>

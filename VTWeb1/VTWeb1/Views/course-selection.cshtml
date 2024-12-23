@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ders Seçimi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .courses {
+      max-width: 600px;
+      margin: auto;
+      padding: 20px;
+      border: 1px solid #000000;
+      border-radius: 10px;
+    }
+    .course-group {
+      margin-bottom: 20px;
+    }
+    .course-group h3 {
+      margin-bottom: 10px;
+    }
+    .course {
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 5px;
+    }
+    button {
+      padding: 10px 20px;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Ders Seçimi</h1>
+  </div>
+  <div class="courses">
+    <div class="course-group">
+      <h3>Grup 1</h3>
+      <div class="course">
+        <span>Yazılım Mühendisliği</span>
+        <button onclick="selectCourse('Yazılım Mühendisliği')">Seç</button>
+      </div>
+      <div class="course">
+        <span>Bilgisayar Ağları</span>
+        <button onclick="selectCourse('Bilgisayar Ağları')">Seç</button>
+      </div>
+    </div>
+    <div class="course-group">
+      <h3>Grup 2</h3>
+      <div class="course">
+        <span>Veri Tabanı Yönetimi</span>
+        <button onclick="selectCourse('Veri Tabanı Yönetimi')">Seç</button>
+      </div>
+      <div class="course">
+        <span>Yapay Zeka</span>
+        <button onclick="selectCourse('Yapay Zeka')">Seç</button>
+      </div>
+    </div>
+    <!-- Ders Seçimini Kaydet Butonu -->
+    <button onclick="submitSelection()">Ders Seçimini Kaydet</button>
+  </div>
+  <script>
+    // Ders seçimi fonksiyonu
+    function selectCourse(courseName) {
+      alert(${courseName} başarıyla seçildi.);
+      // Backend'e POST yapılacak yer burası.
+    }
+
+    // Ders seçimi kaydetme fonksiyonu
+    function submitSelection() {
+      // Ders seçimi işlemleri burada yapılır
+      const success = true; // Örneğin, ders seçimi başarılıysa true olur
+
+      if (success) {
+        window.location.href = "success.html";
+      } else {
+        window.location.href = "error.html";
+      }
+    }
+  </script>
+</body>
+</html>

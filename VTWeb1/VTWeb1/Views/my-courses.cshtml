@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Derslerim</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .table-container {
+      max-width: 600px;
+      margin: 20px auto;
+      border: 1px solid #ff0000;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table th, table td {
+      border: 1px solid #ddd;
+      padding: 10px;
+      text-align: center;
+    }
+    table th {
+      background-color: #ff0000;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Derslerim</h1>
+  </div>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Student ID</th>
+          <th>Ders İsmi</th>
+        </tr>
+      </thead>
+      <tbody id="course-list">
+        <!-- Dinamik olarak buraya dersler eklenecek -->
+      </tbody>
+    </table>
+  </div>
+  <script>
+    // Örnek olarak seçilen dersleri gösteren bir veri
+    const selectedCourses = [
+      { studentId: "12345", courseName: "Yazılım Mühendisliği" },
+      { studentId: "12345", courseName: "Yapay Zeka" },
+    ];
+
+    // Tabloyu doldurmak
+    const courseList = document.getElementById("course-list");
+    selectedCourses.forEach(course => {
+      const row = document.createElement("tr");
+      row.innerHTML = <td>${course.studentId}</td><td>${course.courseName}</td>;
+      courseList.appendChild(row);
+    });
+  </script>
+</body>
+</html>

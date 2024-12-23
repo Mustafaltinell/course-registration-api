@@ -1,0 +1,512 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\coursequotascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\coursequotascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\courseselectionhistoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\courseselectionhistoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\courseselectionhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\courseselectionhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\data\\veritabanibaglanti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\data\\veritabanibaglanti.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\advisors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\advisors.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\views\\admin-panel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\views\\admin-panel.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\transcriptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\transcriptscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\studentcourseselectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\studentcourseselectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\nonconfirmedselectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\nonconfirmedselectionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\coursescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\controllers\\advisorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\controllers\\advisorscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\migrations\\veritabanibaglantimodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\migrations\\veritabanibaglantimodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\migrations\\20241218105033_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\migrations\\20241218105033_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\transcripts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\transcripts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\studentcourseselections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\studentcourseselections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\nonconfirmedselections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\nonconfirmedselections.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\coursequotaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\coursequotaresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\models\\coursequota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\models\\coursequota.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\migrations\\20241218105033_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\migrations\\20241218105033_initialcreate.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|c:\\users\\musta\\onedrive\\belgeler\\vtweb1\\vtweb1\\dto\\nonconfirmedselectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BB863A5-2FCC-41A4-8F22-EC41CF9E3FBE}|VTWeb1\\VTWeb1.csproj|solutionrelative:vtweb1\\dto\\nonconfirmedselectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\OOP\\ASPNETCORE-ILE-UNIVERSITE-BYS-SISTEMI-master\\WebApplication8\\Controllers\\NonConfirmedSelectionsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Student.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\Student.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAYAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:31.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CourseSelectionHistory.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\CourseSelectionHistory.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\CourseSelectionHistory.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\CourseSelectionHistory.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\CourseSelectionHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:27.217Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TranscriptsController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\TranscriptsController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\TranscriptsController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\TranscriptsController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\TranscriptsController.cs",
+              "ViewState": "AgIAAGIAAAAAAAAAAAAswGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:33:15.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentCourseSelectionsController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\StudentCourseSelectionsController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\StudentCourseSelectionsController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\StudentCourseSelectionsController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\StudentCourseSelectionsController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAswJIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:33:07.358Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CourseQuotasController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\CourseQuotasController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\CourseQuotasController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\CourseQuotasController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\CourseQuotasController.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:32:49.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CourseSelectionHistoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\CourseSelectionHistoriesController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\CourseSelectionHistoriesController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\CourseSelectionHistoriesController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\CourseSelectionHistoriesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAxwCAAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:32:59.014Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Course.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\Course.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Course.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\Course.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvxQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:18.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAswKAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:33:11.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VeriTabaniBaglanti.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Data\\VeriTabaniBaglanti.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Data\\VeriTabaniBaglanti.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Data\\VeriTabaniBaglanti.cs",
+              "RelativeToolTip": "VTWeb1\\Data\\VeriTabaniBaglanti.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:09.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Program.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Program.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Program.cs",
+              "RelativeToolTip": "VTWeb1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-21T13:19:16.16Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Advisors.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Advisors.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\Advisors.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Advisors.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\Advisors.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:14.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "admin-panel.cshtml",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Views\\admin-panel.cshtml",
+              "RelativeDocumentMoniker": "VTWeb1\\Views\\admin-panel.cshtml",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Views\\admin-panel.cshtml",
+              "RelativeToolTip": "VTWeb1\\Views\\admin-panel.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2024-12-23T13:47:48.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "NonConfirmedSelectionsController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\NonConfirmedSelectionsController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\NonConfirmedSelectionsController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\NonConfirmedSelectionsController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\NonConfirmedSelectionsController.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAswH4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:33:03.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAswGwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:33:18.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CoursesController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\CoursesController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\CoursesController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\CoursesController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\CoursesController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAswJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:32:54.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AdvisorsController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\AdvisorsController.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Controllers\\AdvisorsController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Controllers\\AdvisorsController.cs",
+              "RelativeToolTip": "VTWeb1\\Controllers\\AdvisorsController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAswI8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-22T19:32:41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "VeriTabaniBaglantiModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Migrations\\VeriTabaniBaglantiModelSnapshot.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Migrations\\VeriTabaniBaglantiModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Migrations\\VeriTabaniBaglantiModelSnapshot.cs",
+              "RelativeToolTip": "VTWeb1\\Migrations\\VeriTabaniBaglantiModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T21:06:02.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\appsettings.json",
+              "RelativeDocumentMoniker": "VTWeb1\\appsettings.json",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\appsettings.json",
+              "RelativeToolTip": "VTWeb1\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2024-12-21T11:48:25.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20241218105033_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Migrations\\20241218105033_InitialCreate.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Migrations\\20241218105033_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Migrations\\20241218105033_InitialCreate.cs",
+              "RelativeToolTip": "VTWeb1\\Migrations\\20241218105033_InitialCreate.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T21:04:34.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Users.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\Users.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Users.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:41.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Transcripts.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Transcripts.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\Transcripts.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\Transcripts.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\Transcripts.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:39.186Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StudentCourseSelections.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\StudentCourseSelections.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\StudentCourseSelections.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\StudentCourseSelections.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\StudentCourseSelections.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBJwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:35.553Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "NonConfirmedSelections.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\NonConfirmedSelections.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\NonConfirmedSelections.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\NonConfirmedSelections.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\NonConfirmedSelections.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T22:25:54.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\LoginViewModel.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\LoginViewModel.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\LoginViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:29.441Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CourseQuotaResponse.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\CourseQuotaResponse.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\CourseQuotaResponse.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\CourseQuotaResponse.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\CourseQuotaResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:23.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CourseQuota.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\CourseQuota.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Models\\CourseQuota.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Models\\CourseQuota.cs",
+              "RelativeToolTip": "VTWeb1\\Models\\CourseQuota.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T11:58:21.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20241218105033_InitialCreate.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Migrations\\20241218105033_InitialCreate.Designer.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\Migrations\\20241218105033_InitialCreate.Designer.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\Migrations\\20241218105033_InitialCreate.Designer.cs",
+              "RelativeToolTip": "VTWeb1\\Migrations\\20241218105033_InitialCreate.Designer.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAQwA8BAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T21:04:56.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "NonConfirmedSelectionDto.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\DTO\\NonConfirmedSelectionDto.cs",
+              "RelativeDocumentMoniker": "VTWeb1\\DTO\\NonConfirmedSelectionDto.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Belgeler\\VTWeb1\\VTWeb1\\DTO\\NonConfirmedSelectionDto.cs",
+              "RelativeToolTip": "VTWeb1\\DTO\\NonConfirmedSelectionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-21T11:57:27.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "NonConfirmedSelectionsController.cs",
+              "DocumentMoniker": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\OOP\\ASPNETCORE-ILE-UNIVERSITE-BYS-SISTEMI-master\\WebApplication8\\Controllers\\NonConfirmedSelectionsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\Masa\u00FCst\u00FC\\OOP\\ASPNETCORE-ILE-UNIVERSITE-BYS-SISTEMI-master\\WebApplication8\\Controllers\\NonConfirmedSelectionsController.cs",
+              "ToolTip": "C:\\Users\\musta\\OneDrive\\Masa\u00FCst\u00FC\\OOP\\ASPNETCORE-ILE-UNIVERSITE-BYS-SISTEMI-master\\WebApplication8\\Controllers\\NonConfirmedSelectionsController.cs",
+              "RelativeToolTip": "..\\..\\Masa\u00FCst\u00FC\\OOP\\ASPNETCORE-ILE-UNIVERSITE-BYS-SISTEMI-master\\WebApplication8\\Controllers\\NonConfirmedSelectionsController.cs",
+              "ViewState": "AgIAAGkAAAAAAAAAAIBZwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-20T22:23:49.834Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

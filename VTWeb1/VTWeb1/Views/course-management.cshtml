@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ders Yönetimi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+    }
+    .header {
+      text-align: center;
+      padding: 20px;
+      background-color: #f4f4f4;
+    }
+    .table-container {
+      max-width: 1000px;
+      margin: 20px auto;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      padding: 20px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    table th, table td {
+      border: 1px solid #ff0000;
+      padding: 10px;
+      text-align: center;
+    }
+    table th {
+      background-color: #ff0000;
+    }
+    .add-course-form {
+      margin-top: 20px;
+      text-align: center;
+    }
+    .add-course-form input, .add-course-form select {
+      margin: 5px;
+      padding: 10px;
+      width: 200px;
+      border: 1px solid #ddd;
+      border-radius: 5px;
+    }
+    .add-course-form button {
+      padding: 10px 20px;
+      border: none;
+      background-color: #007bff;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>Ders Yönetimi</h1>
+  </div>
+  <div class="table-container">
+    <table>
+      <thead>
+        <tr>
+          <th>Ders Kodu</th>
+          <th>Ders Adı</th>
+          <th>Ders Kredisi</th>
+          <th>Öğretim Görevlisi</th>
+          <th>Zorunlu mu?</th>
+        </tr>
+      </thead>
+      <tbody id="course-list">
+        <!-- Dinamik olarak dersler buraya eklenecek -->
+      </tbody>
+    </table>
+    <div class="add-course-form">
+      <h3>Yeni Ders Ekle</h3>
+      <input type="text" placeholder="Ders Kodu" id="course-code">
+      <input type="text" placeholder="Ders Adı" id="course-name">
+      <input type="number" placeholder="Ders Kredisi" id="course-credit">
+      <input type="text" placeholder="Öğretim Görevlisi" id="course-instructor">
+      <select id="course-mandatory">
+        <option value="Evet">Zorunlu</option>
+        <option value="Hayır">Zorunlu Değil</option>
+      </select>
+      <button onclick="addCourse()">Ders Ekle</button>
+    </div>
+  </div>
+  <script>
+    const courseList = document.getElementById("course-list");
+
+    // Örnek dersler
+    const courses = [
+      { code: "CS101", name: "Bilgisayar Programlama", credit: 4, instructor: "Dr. Ayşe Yılmaz", mandatory: "Evet" },
+      { code: "CS102", name: "Veritabanı Sistemleri", credit: 3, instructor: "Dr. Mehmet Demir", mandatory: "Hayır" },
+    ];
+
+    // Dersleri tabloya ekleme
+    function renderCourses() {
+      courseList.innerHTML = "";
+      courses.forEach(course => {
+        const row = document.createElement("tr");
+        row.innerHTML = `
+          <td>${course.code}</td>
+          <td>${course.name}</td>
+          <td>${course.credit}</td>
+          <td>${course.instructor}</td>
+          <td>${course.mandatory}</td>
+        `;
+        courseList.appendChild(row);
+      });
+    }
+
+    function addCourse() {
+      const code = document.getElementById("course-code").value;
+      const name = document.getElementById("course-name").value;
+      const credit = document.getElementById("course-credit").value;
+      const instructor = document.getElementById("course-instructor").value;
+      const mandatory = document.getElementById("course-mandatory").value;
+
+      if (code && name && credit && instructor) {
+        courses.push({ code, name, credit, instructor, mandatory });
+        renderCourses();
+        alert("Ders başarıyla eklendi!");
+      } else {
+        alert("Lütfen tüm alanları doldurun.");
+      }
+    }
+
+    renderCourses();
+  </script>
+</body>
+</html>
