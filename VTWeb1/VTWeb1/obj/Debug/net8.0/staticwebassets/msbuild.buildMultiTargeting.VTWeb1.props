@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\VTWeb1.props" />
-</Project>
